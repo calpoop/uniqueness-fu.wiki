@@ -10,7 +10,7 @@ This skill component can add depth to the gameplay so that some moves can be mor
 
 
 
-## Question: Should the moveset of each round be randomly/procedurally generated, or should each player submit a move for each round?
+## Procedural or Player-Created?
 
 ## Pros of Procedural
 - don't need to find a lot of players to play
