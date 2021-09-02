@@ -21,8 +21,12 @@ the "moveset" can be procedurally generated, so that it is not known exactly whi
 
 
 **Challenges**:
-- what does it take to make AI players tough to play against besides just picking a random move? Should the AI try to "learn" a human player's patterns in order to guess what he/she picks?
-- also about AI: tough to model the "externalities" that allow human players to guess what each other might pick, what patterns might appeal to some players over others
-- actually coming up with the "procedural" generation of the "moves": a bunch of blocks on a grid arranged in random ways? Randomly generated "poses" for a character to be in?
-- should the moveset reset each round, or should the same moveset sometimes be repeated, so that there can be a guessing game of whether the same players repeat the same moves? Does this detract or add to the gameplay?
-- how "winnable" is this game? If all the moves are procedurally generated, what does it really take for a player to reliably be able to pick an unpopular move? Do we need "externalities" to rely upon, like whether some moves resemble some familiar patterns?
+1. what does it take to make AI players tough to play against besides just picking a random move? Should the AI try to "learn" a human player's patterns in order to guess what he/she picks?
+2. also about AI: tough to model the "externalities" that allow human players to guess what each other might pick, what patterns might appeal to some players over others
+3. actually coming up with the "procedural" generation of the "moves": a bunch of blocks on a grid arranged in random ways? Randomly generated "poses" for a character to be in?
+4. should the moveset reset each round, or should the same moveset sometimes be repeated, so that there can be a guessing game of whether the same players repeat the same moves? Does this detract or add to the gameplay?
+5. how "winnable" is this game? If all the moves are procedurally generated, what does it really take for a player to reliably be able to pick an unpopular move? Do we need "externalities" to rely upon, like whether some moves resemble some familiar patterns?
+
+**Potential Solutions**
+
+5. Maybe this game is best considered as a mini-game, such as deciding who makes the first move in another game. The nature of winning MIGHT be too chaotic to be a full-fledged game played multiple times in one sitting. Maybe. Need prototype(s) and testing.
