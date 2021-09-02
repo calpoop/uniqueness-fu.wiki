@@ -30,3 +30,5 @@ the "moveset" can be procedurally generated, so that it is not known exactly whi
 ## Potential Solutions:
 
 5. Maybe this game is best considered as a mini-game, such as deciding who makes the first move in another game. The nature of winning MIGHT be too chaotic to be a full-fledged game played multiple times in one sitting. Maybe. Need prototype(s) and testing.
+
+Oh, maybe instead of procedural generation of movesets, each player creates his own move each round and submits it. Then there is a larger element of winnability since you might be drawn to pick your own move, or you may be able to tell who's move has been created by who.
