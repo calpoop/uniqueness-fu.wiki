@@ -6,8 +6,8 @@ This skill component can add depth to the gameplay so that some moves can be mor
 
 
 **Like the game of H.O.R.S.E.**:  
-In the game of horse, you try to imitate what one player did to "score."
-In uniqueness-fu, each player submits a move, and then all the submitted moves are presented to the players to choose from. Then each player must attempt to perform the move chosen. 
+In the game of horse, you try to imitate what one player did to "score." When one player scores, all other players try to imitate that move.
+In uniqueness-fu, each player submits a move, and then all the submitted moves are presented to the players to choose from. Then each player must attempt to perform the move he or she chose. Instead of one player determining the move for everyone to imitate, everyone submits a move.
 
 So if you are a player that thinks you have a very difficult and unique move, you should be prepared to perform that move twice. It is not enough to randomly mash inputs-- the initial submission goes into the moveset choices, which then need to be imitated exactly once again if you wanted to choose your own move. Of course, you could observe that another move that somebody else submitted is much easier, but then that would make that move much less likely to be unique. The mind games!
 
