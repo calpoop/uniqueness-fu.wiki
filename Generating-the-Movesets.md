@@ -5,7 +5,7 @@ The fact that each player needs to be able to physically align his/her character
 This skill component can add depth to the gameplay so that some moves can be more "unique" simply because they are more difficult to pull off. Of course, the mind games could become deeper once players become more skilled and find that it's easier to form some of the "harder" poses. Also, these difficulties can be very subjective.
 
 
-**Like the game of HORSE**
+**Like the game of HORSE**:  
 In the game of horse, you try to imitate what one player did to "score."
 In uniqueness-fu, each player submits a move, and then all the submitted moves are presented to the players to choose from. Then each player must attempt to perform the move chosen. 
 
